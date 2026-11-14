@@ -35,21 +35,21 @@
                         <img src="../assets/img/imgDefault.svg" alt="s">
                     </div>
                     <div class="intro">
-                        웹과 코딩에 관심이 많은 웹스토리보이입니다.
+                        웹과 코딩에 관심이 많은 김이형입니다.
                     </div>
                     <div class="info">
                         <ul>
                             <li>
                                 <strong>이메일</strong>
-                                <span>webstoryboy@naver.com</span>
+                                <span>https://opyeb.com/contact/</span>
                             </li>
                             <li>
                                 <strong>이름</strong>
-                                <span>황상연</span>
+                                <span>김이형</span>
                             </li>
                             <li>
                                 <strong>닉네임</strong>
-                                <span>리치클럽</span>
+                                <span>YH</span>
                             </li>
                             <li>
                                 <strong>생일</strong>
