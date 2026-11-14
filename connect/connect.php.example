@@ -1,0 +1,12 @@
+<?php
+    // DB 접속 설정 예시 파일입니다.
+    // 이 파일을 connect.php 로 복사한 뒤 본인 환경의 값을 채워 사용하세요.
+    // connect.php 는 .gitignore 에 등록되어 저장소에 올라가지 않습니다.
+    $host = "localhost";
+    $user = "YOUR_DB_USER";
+    $pass = "YOUR_DB_PASSWORD";
+    $db   = "YOUR_DB_NAME";
+
+    $connect = new mysqli($host, $user, $pass, $db);
+    $connect->set_charset("utf8");
+?>
